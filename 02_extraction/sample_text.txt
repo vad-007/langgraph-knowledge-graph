@@ -1,0 +1,5 @@
+Meta AI released the Llama 3 model family as open-weight language models for developers and researchers. Later, Meta introduced Llama 3.3 70B, which improved reasoning and tool-calling performance while remaining openly downloadable on Hugging Face.
+
+Groq Inc. built specialized Language Processing Unit (LPU) hardware designed for ultra-fast inference. Developers can run Llama 3.3 70B and Mixtral 8x7B on Groq at low latency through its cloud API. Mixtral 8x7B was created by Mistral AI, a Paris-based company co-founded by Arthur Mensch.
+
+To orchestrate multi-step AI workflows, LangChain Inc created LangGraph, a framework for building stateful agent graphs. Many teams combine the LangGraph framework with Hugging Face sentence-transformers models such as all-MiniLM-L6-v2 to build hybrid retrieval and Knowledge Graph agents.

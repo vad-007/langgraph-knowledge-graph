@@ -1,0 +1,181 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "entity_type": "Organization",
+      "aliases": [
+        "Meta AI"
+      ],
+      "id": "Meta AI"
+    },
+    {
+      "entity_type": "Model",
+      "aliases": [
+        "Llama 3"
+      ],
+      "id": "Llama 3"
+    },
+    {
+      "entity_type": "Model",
+      "aliases": [
+        "Llama 3.3 70B"
+      ],
+      "id": "Llama 3.3 70B"
+    },
+    {
+      "entity_type": "Organization",
+      "aliases": [
+        "Hugging Face"
+      ],
+      "id": "Hugging Face"
+    },
+    {
+      "entity_type": "Organization",
+      "aliases": [
+        "Groq Inc."
+      ],
+      "id": "Groq Inc."
+    },
+    {
+      "entity_type": "Model",
+      "aliases": [
+        "LPU hardware"
+      ],
+      "id": "LPU hardware"
+    },
+    {
+      "entity_type": "Model",
+      "aliases": [
+        "Mixtral 8x7B"
+      ],
+      "id": "Mixtral 8x7B"
+    },
+    {
+      "entity_type": "Organization",
+      "aliases": [
+        "Mistral AI"
+      ],
+      "id": "Mistral AI"
+    },
+    {
+      "entity_type": "Person",
+      "aliases": [
+        "Arthur Mensch"
+      ],
+      "id": "Arthur Mensch"
+    },
+    {
+      "entity_type": "Organization",
+      "aliases": [
+        "LangChain Inc"
+      ],
+      "id": "LangChain Inc"
+    },
+    {
+      "entity_type": "Framework",
+      "aliases": [
+        "LangGraph"
+      ],
+      "id": "LangGraph"
+    },
+    {
+      "entity_type": "Model",
+      "aliases": [
+        "all-MiniLM-L6-v2"
+      ],
+      "id": "all-MiniLM-L6-v2"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "DEVELOPED",
+      "evidence": "Meta AI released the Llama 3 model family",
+      "chunk_id": 1,
+      "source": "Meta AI",
+      "target": "Llama 3",
+      "key": "DEVELOPED"
+    },
+    {
+      "relation": "DEVELOPED",
+      "evidence": "Meta introduced Llama 3.3 70B",
+      "chunk_id": 1,
+      "source": "Meta AI",
+      "target": "Llama 3.3 70B",
+      "key": "DEVELOPED"
+    },
+    {
+      "relation": "RUNS_ON",
+      "evidence": "run Llama 3.3 70B and Mixtral 8x7B on Groq",
+      "chunk_id": 2,
+      "source": "Llama 3.3 70B",
+      "target": "Groq Inc.",
+      "key": "RUNS_ON"
+    },
+    {
+      "relation": "HOSTS",
+      "evidence": "remaining openly downloadable on Hugging Face",
+      "chunk_id": 1,
+      "source": "Hugging Face",
+      "target": "Llama 3.3 70B",
+      "key": "HOSTS"
+    },
+    {
+      "relation": "HOSTS",
+      "evidence": "Hugging Face sentence-transformers models such as all-MiniLM-L6-v2",
+      "chunk_id": 3,
+      "source": "Hugging Face",
+      "target": "all-MiniLM-L6-v2",
+      "key": "HOSTS"
+    },
+    {
+      "relation": "DEVELOPED",
+      "evidence": "Groq Inc. built specialized Language Processing Unit (LPU) hardware",
+      "chunk_id": 2,
+      "source": "Groq Inc.",
+      "target": "LPU hardware",
+      "key": "DEVELOPED"
+    },
+    {
+      "relation": "RUNS_ON",
+      "evidence": "run Llama 3.3 70B and Mixtral 8x7B on Groq",
+      "chunk_id": 2,
+      "source": "Mixtral 8x7B",
+      "target": "Groq Inc.",
+      "key": "RUNS_ON"
+    },
+    {
+      "relation": "DEVELOPED",
+      "evidence": "Mixtral 8x7B was created by Mistral AI",
+      "chunk_id": 2,
+      "source": "Mistral AI",
+      "target": "Mixtral 8x7B",
+      "key": "DEVELOPED"
+    },
+    {
+      "relation": "FOUNDED",
+      "evidence": "co-founded by Arthur Mensch",
+      "chunk_id": 2,
+      "source": "Arthur Mensch",
+      "target": "Mistral AI",
+      "key": "FOUNDED"
+    },
+    {
+      "relation": "FOUNDED",
+      "evidence": "LangChain Inc created LangGraph",
+      "chunk_id": 3,
+      "source": "LangChain Inc",
+      "target": "LangGraph",
+      "key": "FOUNDED"
+    },
+    {
+      "relation": "USES",
+      "evidence": "combine the LangGraph framework with Hugging Face sentence-transformers models such as all-MiniLM-L6-v2",
+      "chunk_id": 3,
+      "source": "LangGraph",
+      "target": "all-MiniLM-L6-v2",
+      "key": "USES"
+    }
+  ]
+}

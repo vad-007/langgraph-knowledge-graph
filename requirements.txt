@@ -1,0 +1,6 @@
+langchain-groq
+langchain-huggingface
+sentence-transformers
+langgraph
+pydantic
+networkx

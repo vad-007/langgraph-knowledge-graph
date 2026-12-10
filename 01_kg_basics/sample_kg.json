@@ -1,0 +1,187 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "entity_type": "Organization",
+      "country": "USA",
+      "focus": "Open-weight LLMs",
+      "id": "Meta AI"
+    },
+    {
+      "entity_type": "Organization",
+      "country": "France",
+      "focus": "Open-weight LLMs",
+      "id": "Mistral AI"
+    },
+    {
+      "entity_type": "Organization",
+      "country": "USA/France",
+      "focus": "AI Hub & Models",
+      "id": "Hugging Face"
+    },
+    {
+      "entity_type": "Organization",
+      "country": "USA",
+      "focus": "Agent Frameworks",
+      "id": "LangChain Inc"
+    },
+    {
+      "entity_type": "Organization",
+      "country": "USA",
+      "focus": "LPU Inference",
+      "id": "Groq"
+    },
+    {
+      "entity_type": "Person",
+      "role": "CEO & Co-founder",
+      "id": "Arthur Mensch"
+    },
+    {
+      "entity_type": "Person",
+      "role": "CEO & Co-founder",
+      "id": "Harrison Chase"
+    },
+    {
+      "entity_type": "Person",
+      "role": "CEO & Founder",
+      "id": "Jonathan Ross"
+    },
+    {
+      "entity_type": "Model",
+      "parameters": "8B",
+      "open_weights": true,
+      "id": "Llama 3.1 8B"
+    },
+    {
+      "entity_type": "Model",
+      "parameters": "70B",
+      "open_weights": true,
+      "id": "Llama 3.3 70B"
+    },
+    {
+      "entity_type": "Model",
+      "parameters": "46.7B MoE",
+      "open_weights": true,
+      "id": "Mixtral 8x7B"
+    },
+    {
+      "entity_type": "Model",
+      "parameters": "22M",
+      "task": "Embeddings",
+      "id": "all-MiniLM-L6-v2"
+    },
+    {
+      "entity_type": "Framework",
+      "purpose": "Stateful Agent Workflows",
+      "id": "LangGraph"
+    },
+    {
+      "entity_type": "Framework",
+      "purpose": "In-memory Graph Analysis",
+      "id": "NetworkX"
+    },
+    {
+      "entity_type": "Framework",
+      "purpose": "Dense Text Embeddings",
+      "id": "Sentence-Transformers"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "DEVELOPED",
+      "source": "Meta AI",
+      "target": "Llama 3.1 8B",
+      "key": "DEVELOPED"
+    },
+    {
+      "relation": "DEVELOPED",
+      "source": "Meta AI",
+      "target": "Llama 3.3 70B",
+      "key": "DEVELOPED"
+    },
+    {
+      "relation": "DEVELOPED",
+      "source": "Mistral AI",
+      "target": "Mixtral 8x7B",
+      "key": "DEVELOPED"
+    },
+    {
+      "relation": "HOSTS",
+      "source": "Hugging Face",
+      "target": "Llama 3.1 8B",
+      "key": "HOSTS"
+    },
+    {
+      "relation": "HOSTS",
+      "source": "Hugging Face",
+      "target": "Mixtral 8x7B",
+      "key": "HOSTS"
+    },
+    {
+      "relation": "HOSTS",
+      "source": "Hugging Face",
+      "target": "all-MiniLM-L6-v2",
+      "key": "HOSTS"
+    },
+    {
+      "relation": "DEVELOPED",
+      "source": "LangChain Inc",
+      "target": "LangGraph",
+      "key": "DEVELOPED"
+    },
+    {
+      "relation": "FOUNDED",
+      "year": 2023,
+      "source": "Arthur Mensch",
+      "target": "Mistral AI",
+      "key": "FOUNDED"
+    },
+    {
+      "relation": "FOUNDED",
+      "year": 2022,
+      "source": "Harrison Chase",
+      "target": "LangChain Inc",
+      "key": "FOUNDED"
+    },
+    {
+      "relation": "FOUNDED",
+      "year": 2016,
+      "source": "Jonathan Ross",
+      "target": "Groq",
+      "key": "FOUNDED"
+    },
+    {
+      "relation": "RUNS_ON",
+      "source": "Llama 3.1 8B",
+      "target": "Groq",
+      "key": "RUNS_ON"
+    },
+    {
+      "relation": "RUNS_ON",
+      "source": "Llama 3.3 70B",
+      "target": "Groq",
+      "key": "RUNS_ON"
+    },
+    {
+      "relation": "RUNS_ON",
+      "source": "Mixtral 8x7B",
+      "target": "Groq",
+      "key": "RUNS_ON"
+    },
+    {
+      "relation": "BUILT_WITH",
+      "source": "all-MiniLM-L6-v2",
+      "target": "Sentence-Transformers",
+      "key": "BUILT_WITH"
+    },
+    {
+      "relation": "INSPIRED_BY",
+      "note": "Graph state & edge execution",
+      "source": "LangGraph",
+      "target": "NetworkX",
+      "key": "INSPIRED_BY"
+    }
+  ]
+}
