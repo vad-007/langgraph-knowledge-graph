@@ -9,7 +9,6 @@ Pipeline:
 
 from __future__ import annotations
 
-import math
 import re
 import sys
 from pathlib import Path
@@ -28,6 +27,7 @@ from pydantic import BaseModel, Field
 
 from utils.env_loader import load_project_env
 from utils.kg_io import save_graph_json
+from utils.vector_utils import cosine_similarity
 
 GROQ_MODEL = "openai/gpt-oss-20b"
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
@@ -77,16 +77,6 @@ def normalize_name(name: str) -> str:
     cleaned = re.sub(r"\s+", " ", name.strip().lower())
     cleaned = re.sub(r"\b(inc\.?|corp\.?|llc|framework|model)\b", "", cleaned).strip()
     return re.sub(r"\s+", " ", cleaned)
-
-
-def cosine_similarity(vec_a: list[float], vec_b: list[float]) -> float:
-    """Compute cosine similarity between two embedding vectors."""
-    dot = sum(a * b for a, b in zip(vec_a, vec_b))
-    norm_a = math.sqrt(sum(a * a for a in vec_a))
-    norm_b = math.sqrt(sum(b * b for b in vec_b))
-    if norm_a == 0.0 or norm_b == 0.0:
-        return 0.0
-    return dot / (norm_a * norm_b)
 
 
 class EntityResolver:
